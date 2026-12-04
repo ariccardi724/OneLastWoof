@@ -8,7 +8,7 @@
   "orientation": "portrait-primary",
   "background_color": "#14171f",
   "theme_color": "#14171f",
-  "description": "German Shepherd training tracker with docked Wolfie reactions, tiered calm celebrations, Treat Jar, Wag Meter, Trail, Passport, and Resort Report Card.",
+  "description": "German Shepherd training tracker with an interactive 3D Wolfie assistant, Treat Jar, Wag Meter, Trail, and Pawgress.",
   "icons": [
     {
       "src": "./icons/icon-96.png",
