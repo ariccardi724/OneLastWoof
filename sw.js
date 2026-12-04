@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wolfies-2nd-woof-v12';
+const CACHE_NAME = 'wolfies-2nd-woof-v13';
 const ASSETS = [
   './',
   './index.html',
