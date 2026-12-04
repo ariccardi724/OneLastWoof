@@ -1,0 +1,612 @@
+[
+  {
+    "id": "watch-focus",
+    "title": "Watch & Focus Check-In",
+    "category": "Focus & Impulse",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "Quiet Room Eye Contact",
+        "rounds": 3,
+        "reps": 10,
+        "passMin": 8,
+        "dropBelow": 6,
+        "advisoryLock": false,
+        "goal": "Earn 1 second of calm eye contact indoors with zero distractions.",
+        "steps": [
+          "Stand in a quiet room with high-value treats ready in your hand.",
+          "Bring a treat briefly near your eye line, say 'Watch' once, and wait.",
+          "The instant Wolfie locks eyes with you, mark with 'Yes!' and feed.",
+          "Reset for a moment between reps and finish the round on an easy win."
+        ],
+        "stopSigns": "Looking away repeatedly, yawning, or refusing treats.",
+        "whyItHelps": "Builds a fast check-in habit so Wolfie looks to you before reacting."
+      },
+      {
+        "stage": 2,
+        "name": "3-Second Hold Without Lure",
+        "rounds": 3,
+        "reps": 10,
+        "passMin": 8,
+        "dropBelow": 6,
+        "advisoryLock": false,
+        "goal": "Hold eye contact for 3 seconds with your treat hand resting at your side.",
+        "steps": [
+          "Keep treats in your pouch or pocket instead of holding them up.",
+          "Say 'Watch' once and count a calm 'one-two-three' while Wolfie holds eye contact.",
+          "Mark with 'Yes!' on beat three and deliver the treat from your pouch.",
+          "If Wolfie breaks early, shorten to 2 seconds on the next rep to rebuild rhythm."
+        ],
+        "stopSigns": "Scanning the room, pacing, or vocalizing out of frustration.",
+        "whyItHelps": "Removes reliance on food lures and builds steady attention."
+      },
+      {
+        "stage": 3,
+        "name": "Yard & Mild Distractions",
+        "rounds": 3,
+        "reps": 10,
+        "passMin": 8,
+        "dropBelow": 6,
+        "advisoryLock": false,
+        "goal": "Check in on cue outdoors in the yard with everyday sights and sounds.",
+        "steps": [
+          "Work on a loose leash in the yard while normal outdoor sounds happen nearby.",
+          "Wait for a brief sniff, say 'Watch' once in an upbeat tone, and reward eye contact.",
+          "Add a 2-step move between reps so Wolfie practices re-engaging after motion.",
+          "End promptly if arousal climbs or focus drops."
+        ],
+        "stopSigns": "Hard staring at the fence, raised hackles, or ignoring cue twice in a row.",
+        "whyItHelps": "Transfers indoor focus into real outdoor walks and yard time."
+      }
+    ]
+  },
+  {
+    "id": "leave-it-guarding",
+    "title": "Leave-It & Guarding Softener",
+    "category": "Guarding & Calm",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "Closed-Fist Pullback",
+        "rounds": 3,
+        "reps": 10,
+        "passMin": 8,
+        "dropBelow": 6,
+        "advisoryLock": false,
+        "goal": "Step or lean back voluntarily from a closed hand holding a low-value treat.",
+        "steps": [
+          "Enclose a plain kibble in one fist and present it calmly at nose height.",
+          "Say 'Leave it' once; wait silently without pulling your hand away.",
+          "The second Wolfie backs off or looks away, mark 'Yes!' and feed a better treat from your other hand.",
+          "Never feed the forbidden piece\u2014always reward from the free hand."
+        ],
+        "stopSigns": "Mouthing hard, stiffening, or freezing over your hand.",
+        "whyItHelps": "Teaches that backing away from a tempting item pays better than grabbing."
+      },
+      {
+        "stage": 2,
+        "name": "Open-Palm & Floor Item",
+        "rounds": 3,
+        "reps": 10,
+        "passMin": 8,
+        "dropBelow": 6,
+        "advisoryLock": false,
+        "goal": "Disengage from a low-value item placed on the floor at safe leash distance.",
+        "steps": [
+          "Keep Wolfie on a loose leash and set a dull object or low-value chew 3 feet away.",
+          "Say 'Leave it' once before Wolfie reaches the item.",
+          "Mark the moment his head turns back to you and toss a high-value treat away from the item.",
+          "Pick up the floor object only after Wolfie steps away for the tossed treat."
+        ],
+        "stopSigns": "Stiff posture, whale eye, hover-guarding, or lip lift.",
+        "whyItHelps": "Replaces guarding tension with a predictable step-away pattern."
+      },
+      {
+        "stage": 3,
+        "name": "Calm Trade-Up Game",
+        "rounds": 2,
+        "reps": 10,
+        "passMin": 8,
+        "dropBelow": 6,
+        "advisoryLock": true,
+        "goal": "Trade a medium-value toy calmly for high-value food and immediately get the toy back.",
+        "steps": [
+          "Approach at a relaxed angle while Wolfie holds a medium-value toy.",
+          "Cue 'Trade', wait for him to release, mark 'Yes!', and feed two high-value treats.",
+          "Give the toy right back on most reps so trading doesn't mean losing his treasure.",
+          "Skip or pause immediately if any tension appears around the item."
+        ],
+        "stopSigns": "Freezing, low growl, clutching the toy tighter, or gulping frantically.",
+        "whyItHelps": "Builds trust that a human approaching his resources predicts a bonus."
+      }
+    ]
+  },
+  {
+    "id": "loose-leash-heel",
+    "title": "Loose-Leash Heel & Pivot",
+    "category": "Outdoor Walking",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "3-Step Position Check",
+        "rounds": 3,
+        "reps": 10,
+        "passMin": 8,
+        "dropBelow": 6,
+        "advisoryLock": false,
+        "goal": "Walk 3 calm steps beside your leg with a soft J-curve in the leash.",
+        "steps": [
+          "Start indoors or on a quiet driveway with Wolfie at your side.",
+          "Take 3 relaxed steps while feeding a treat right at your trouser seam.",
+          "Stop calmly; reward if Wolfie pauses with you without forging ahead.",
+          "Keep the leash completely slack\u2014reset quietly if tension appears."
+        ],
+        "stopSigns": "Leash biting, jumping, or frantic pulling forward.",
+        "whyItHelps": "Establishes where the 'reward zone' lives before adding distance."
+      },
+      {
+        "stage": 2,
+        "name": "Smooth 180-Degree Pivots",
+        "rounds": 3,
+        "reps": 10,
+        "passMin": 8,
+        "dropBelow": 6,
+        "advisoryLock": false,
+        "goal": "Follow smooth handler turns without leash tension.",
+        "steps": [
+          "Walk 6 to 8 paces at an easy cadence in the yard or quiet sidewalk.",
+          "Say 'This way', turn smoothly 180 degrees, and praise as Wolfie swings with you.",
+          "Mark and reward at your side two steps after completing the turn.",
+          "Avoid snapping the leash\u2014use your voice and motion to guide the pivot."
+        ],
+        "stopSigns": "Bracing against turns, high panting, or lunging toward scents.",
+        "whyItHelps": "Gives you an effortless escape U-turn whenever triggers appear ahead."
+      },
+      {
+        "stage": 3,
+        "name": "Field Walk With Sniff Breaks",
+        "rounds": 2,
+        "reps": 10,
+        "passMin": 8,
+        "dropBelow": 6,
+        "advisoryLock": false,
+        "goal": "Alternate 15 paces of loose-leash walking with released sniff breaks.",
+        "steps": [
+          "Walk 15 calm paces in an open field with low-to-moderate distractions.",
+          "Mark 'Yes!' for loose-leash check-ins and release with 'Go sniff' as a real-life reward.",
+          "After 10 seconds of sniffing, call Wolfie back to your side for the next rep.",
+          "Keep rounds short so Wolfie stays relaxed and responsive."
+        ],
+        "stopSigns": "Scanning horizon nonstop, ears pinned forward, or ignoring 'This way'.",
+        "whyItHelps": "Pairs structured walking with decompression sniffing to keep arousal low."
+      }
+    ]
+  },
+  {
+    "id": "lat-distance-check",
+    "title": "Look-at-That (LAT) Distance",
+    "category": "Other-Dog Calm",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "Neutral Object Glance-Back",
+        "rounds": 3,
+        "reps": 10,
+        "passMin": 8,
+        "dropBelow": 6,
+        "advisoryLock": false,
+        "goal": "Practice the Look-at-That rhythm using a stationary object before any dogs are present.",
+        "steps": [
+          "Place a cone, chair, or backpack 15 feet away in a calm yard.",
+          "The moment Wolfie glances toward the object, mark 'Yes!' immediately.",
+          "When his head turns back to you for the treat, deliver high-value food.",
+          "Repeat until glancing at a novelty triggers an automatic turn back to you."
+        ],
+        "stopSigns": "Frustration barking or confusion\u2014simplify by stepping closer to you.",
+        "whyItHelps": "Builds crisp timing and muscle memory for both handler and dog safely."
+      },
+      {
+        "stage": 2,
+        "name": "Distant Dog Beyond Threshold",
+        "rounds": 2,
+        "reps": 10,
+        "passMin": 8,
+        "dropBelow": 6,
+        "advisoryLock": true,
+        "goal": "Notice a calm dog far across a field and turn back to you smoothly.",
+        "steps": [
+          "Position far enough away that Wolfie notices the other dog with loose body language.",
+          "Mark the first calm glance with 'Yes!' before staring locks in.",
+          "Feed treats stepping slightly away from the other dog to create relief space.",
+          "If Wolfie cannot disengage, add 20+ feet of distance before trying again."
+        ],
+        "stopSigns": "Stiffening, lunging, barking, hard fixation, or refusing high-value treats.",
+        "whyItHelps": "Rewires seeing another dog from a threat signal into a check-in cue."
+      },
+      {
+        "stage": 3,
+        "name": "Parallel Arc With Space",
+        "rounds": 2,
+        "reps": 10,
+        "passMin": 8,
+        "dropBelow": 6,
+        "advisoryLock": true,
+        "goal": "Walk a wide curved arc past a calm dog while checking in repeatedly.",
+        "steps": [
+          "Walk on a wide curve rather than head-on, keeping generous distance.",
+          "Mark brief glances toward the other dog and reward briskly at your side.",
+          "Use a smooth 'This way' pivot whenever tension rises even slightly.",
+          "Exit the area on a calm rep while Wolfie is still under threshold."
+        ],
+        "stopSigns": "Forward leaning on leash, closed mouth tension, or vocalizing.",
+        "whyItHelps": "Builds real-world passing skills without flooding Wolfie's comfort zone."
+      }
+    ]
+  },
+  {
+    "id": "place-mat-settle",
+    "title": "Place / Mat Calm Settle",
+    "category": "Focus & Impulse",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "Four Paws on the Mat",
+        "rounds": 3,
+        "reps": 8,
+        "passMin": 7,
+        "dropBelow": 5,
+        "advisoryLock": false,
+        "goal": "Step onto the mat on cue and settle into a sit or down.",
+        "steps": [
+          "Stand next to Wolfie's mat and gesture toward it while saying 'Place'.",
+          "Mark 'Yes!' as soon as all four paws are on the mat and feed on the mat.",
+          "Deliver 2 slow treats in a row while he stays on the mat.",
+          "Release clearly with 'Free' and toss a small kibble off the mat to reset."
+        ],
+        "stopSigns": "Pacing off the mat immediately or chewing the mat edge.",
+        "whyItHelps": "Creates a clear, predictable calm zone Wolfie knows how to find."
+      },
+      {
+        "stage": 2,
+        "name": "Duration & Two-Step Distance",
+        "rounds": 3,
+        "reps": 8,
+        "passMin": 7,
+        "dropBelow": 5,
+        "advisoryLock": false,
+        "goal": "Stay relaxed on the mat for 15 seconds while you step two paces away.",
+        "steps": [
+          "Send Wolfie to 'Place' and wait for a relaxed down.",
+          "Take two calm steps back, pause 3 seconds, then return to reward on the mat.",
+          "Build up to 15 seconds total with calm breathing and soft eyes.",
+          "Always return to the mat to reward before giving your 'Free' release."
+        ],
+        "stopSigns": "Whining, creeping paws off the edge, or popping up repeatedly.",
+        "whyItHelps": "Teaches an off-switch while household members move around the room."
+      },
+      {
+        "stage": 3,
+        "name": "Outdoor Mat Settle",
+        "rounds": 2,
+        "reps": 8,
+        "passMin": 7,
+        "dropBelow": 5,
+        "advisoryLock": false,
+        "goal": "Settle on a portable mat in the yard or quiet park edge.",
+        "steps": [
+          "Unroll Wolfie's familiar mat in a shady outdoor spot on a loose leash.",
+          "Cue 'Place' and feed calm treats directly between his front paws.",
+          "Reward any sigh, hip roll, or relaxed ear drop while staying on the mat.",
+          "Release cleanly after 30 seconds before boredom sets in."
+        ],
+        "stopSigns": "Hyper-alert scanning, barking at passersby, or refusing to lie down.",
+        "whyItHelps": "Gives Wolfie a portable safe base during outdoor outings or breaks."
+      }
+    ]
+  },
+  {
+    "id": "handler-focus-recall",
+    "title": "Check-In Recall & Ball Reward",
+    "category": "Outdoor Walking",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "Short-Range Name & Come",
+        "rounds": 3,
+        "reps": 6,
+        "passMin": 5,
+        "dropBelow": 4,
+        "advisoryLock": false,
+        "goal": "Turn and trot straight to you from 10 feet away in a quiet space.",
+        "steps": [
+          "Start 10 feet away indoors or in a fenced yard while Wolfie is lightly distracted.",
+          "Say your recall cue once in a cheerful tone and take two quick steps backward.",
+          "When Wolfie arrives, mark 'Yes!' and pay with a mini jackpot of treats.",
+          "Release him right back to explore so recall never feels like fun ending."
+        ],
+        "stopSigns": "Hesitating, circling wide, or ignoring cue due to distractions.",
+        "whyItHelps": "Makes turning toward you an automatic, rewarding reflex."
+      },
+      {
+        "stage": 2,
+        "name": "Long-Line Recall With Ball Toss",
+        "rounds": 3,
+        "reps": 6,
+        "passMin": 5,
+        "dropBelow": 4,
+        "advisoryLock": false,
+        "goal": "Come cleanly from 25 feet on a long line and earn a controlled tennis-ball toss.",
+        "steps": [
+          "Attach a 20\u201330 ft long line to a back-clip harness in a quiet field.",
+          "Call once while Wolfie is sniffing and cheer as soon as he turns.",
+          "Reward arrival with a treat first, then one short controlled ball toss.",
+          "Retrieve calmly and reset for the next rep."
+        ],
+        "stopSigns": "Bolting past you, guarding the ball, or high frantic arousal.",
+        "whyItHelps": "Harnesses Shepherd play drive to power a super-reliable recall."
+      },
+      {
+        "stage": 3,
+        "name": "Distracted Recall Check-In",
+        "rounds": 2,
+        "reps": 6,
+        "passMin": 5,
+        "dropBelow": 4,
+        "advisoryLock": true,
+        "goal": "Break away from novel smells or distant movement on a long line.",
+        "steps": [
+          "Work on a long line in an open area with mild environmental distractions.",
+          "Call once before Wolfie gets locked into a scent or distant movement.",
+          "Celebrate arrival generously with high-value food and brief play.",
+          "Keep the long line on for safety\u2014never test off-leash near unknown dogs."
+        ],
+        "stopSigns": "Locking onto distant triggers, lunging to end of line, or refusing treats.",
+        "whyItHelps": "Builds a dependable emergency recall in real outdoor settings."
+      }
+    ]
+  },
+  {
+    "id": "doorway-threshold",
+    "title": "Doorway & Gate Sit-Stay",
+    "category": "Focus & Impulse",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "Pause at Closed Door",
+        "rounds": 3,
+        "reps": 8,
+        "passMin": 7,
+        "dropBelow": 5,
+        "advisoryLock": false,
+        "goal": "Sit calmly when approaching an interior door before touching the handle.",
+        "steps": [
+          "Walk up to a closed interior door on a loose leash and stop.",
+          "Cue 'Sit' once; mark 'Yes!' and feed as soon as Wolfie sits calmly.",
+          "Touch the doorknob briefly without opening; reward if Wolfie stays seated.",
+          "Step back a few feet to reset for the next rep."
+        ],
+        "stopSigns": "Pawing the door, whining loudly, or surging into the frame.",
+        "whyItHelps": "Replaces doorway rushing with calm impulse control."
+      },
+      {
+        "stage": 2,
+        "name": "Open Door Crack & Eye Contact",
+        "rounds": 3,
+        "reps": 8,
+        "passMin": 7,
+        "dropBelow": 5,
+        "advisoryLock": false,
+        "goal": "Hold a sit while the door opens halfway and wait for your release cue.",
+        "steps": [
+          "Cue 'Sit' at the door and open it halfway smoothly.",
+          "If Wolfie starts to stand, calmly close the door without scolding and reset.",
+          "When he stays seated and glances up at you, mark 'Yes!' and say 'Okay!' to walk through.",
+          "Reward again calmly on the other side."
+        ],
+        "stopSigns": "Bolting through the gap or intense barking at outside noises.",
+        "whyItHelps": "Prevents accidental dashes into yards or streets where surprises wait."
+      },
+      {
+        "stage": 3,
+        "name": "Yard Gate & Car Exit Control",
+        "rounds": 2,
+        "reps": 8,
+        "passMin": 7,
+        "dropBelow": 5,
+        "advisoryLock": false,
+        "goal": "Wait for your release word at the yard gate or car door outdoors.",
+        "steps": [
+          "Clip leash securely before opening the gate or car door.",
+          "Wait for a calm sit and brief check-in glance with the barrier fully open.",
+          "Give your 'Okay!' release cue and walk out calmly on a loose leash.",
+          "Reward the first relaxed step outside."
+        ],
+        "stopSigns": "Lunging straight out of the vehicle or high-pitched stress whining.",
+        "whyItHelps": "Starts every outdoor outing calm instead of already over threshold."
+      }
+    ]
+  },
+  {
+    "id": "drop-trade-release",
+    "title": "Drop-It & Calm Release",
+    "category": "Guarding & Calm",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "Treat-Under-Nose Drop",
+        "rounds": 3,
+        "reps": 8,
+        "passMin": 7,
+        "dropBelow": 5,
+        "advisoryLock": false,
+        "goal": "Drop a low-value tug toy immediately when a tasty treat appears.",
+        "steps": [
+          "Play gently with a low-value tug toy for 3 seconds, then freeze the toy still.",
+          "Say 'Drop' once and place a smelly treat right in front of Wolfie's nose.",
+          "Mark 'Yes!' the instant his mouth opens and feed the treat.",
+          "Resume gentle play immediately on half the reps so 'Drop' predicts more fun."
+        ],
+        "stopSigns": "Clenching harder, backing away with the toy, or stiff growling.",
+        "whyItHelps": "Builds a cheerful, conflict-free release without prying anything away."
+      },
+      {
+        "stage": 2,
+        "name": "Cue Before Food Appears",
+        "rounds": 3,
+        "reps": 8,
+        "passMin": 7,
+        "dropBelow": 5,
+        "advisoryLock": false,
+        "goal": "Release the toy on the verbal 'Drop' cue before seeing a treat.",
+        "steps": [
+          "Keep treats out of sight in your pouch during 5 seconds of calm play.",
+          "Freeze the toy still and say 'Drop' once in a friendly, matter-of-fact tone.",
+          "Wait up to 3 seconds; mark 'Yes!' the moment he lets go and pay from your pouch.",
+          "Toss the toy back or restart play right away."
+        ],
+        "stopSigns": "Turning away with the toy or snapping toward hands.",
+        "whyItHelps": "Makes 'Drop' work reliably even when your hands are empty."
+      },
+      {
+        "stage": 3,
+        "name": "Outdoor Ball & Found-Item Drop",
+        "rounds": 2,
+        "reps": 8,
+        "passMin": 7,
+        "dropBelow": 5,
+        "advisoryLock": true,
+        "goal": "Drop a tennis ball or outdoor stick smoothly in the yard.",
+        "steps": [
+          "Roll a tennis ball gently in the yard on a loose leash or long line.",
+          "When Wolfie brings it near, cue 'Drop' once and wait calmly.",
+          "Mark the drop, feed a high-value treat, and roll the ball again.",
+          "End on a calm treat scatter rather than taking the ball abruptly."
+        ],
+        "stopSigns": "Running off to guard the ball or stiff body when you step closer.",
+        "whyItHelps": "Keeps outdoor fetch safe and prevents guarding of found items."
+      }
+    ]
+  },
+  {
+    "id": "muzzle-handling-comfort",
+    "title": "Handling & Muzzle Comfort",
+    "category": "Safety & Care",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "Chin Rest & Cooperative Touch",
+        "rounds": 3,
+        "reps": 8,
+        "passMin": 7,
+        "dropBelow": 5,
+        "advisoryLock": false,
+        "goal": "Rest chin willingly in your palm while you briefly touch collar or shoulder.",
+        "steps": [
+          "Hold your open palm low and reward Wolfie for resting his chin on it.",
+          "With your other hand, lightly touch his collar clip for 1 second, mark 'Yes!', and feed.",
+          "If Wolfie pulls his head back, pause respectfully\u2014he controls the pace.",
+          "Keep sessions super brief and upbeat."
+        ],
+        "stopSigns": "Ducking away, whale eye, lip licking, or stiff ears.",
+        "whyItHelps": "Makes vet exams, harness clipping, and leash handling stress-free."
+      },
+      {
+        "stage": 2,
+        "name": "Voluntary Nose-In Basket",
+        "rounds": 2,
+        "reps": 8,
+        "passMin": 7,
+        "dropBelow": 5,
+        "advisoryLock": true,
+        "goal": "Put nose happily into a basket muzzle for treats without strapping it.",
+        "steps": [
+          "Hold a well-fitted basket muzzle steady with tasty cheese or meat inside the front.",
+          "Let Wolfie push his own nose in\u2014never push the muzzle onto his face.",
+          "Mark 'Yes!' while his nose is inside and feed through the basket slots.",
+          "Pull the muzzle away gently after 2\u20133 seconds so he stays eager for the next rep."
+        ],
+        "stopSigns": "Backing up, pawing the basket, or freezing near it.",
+        "whyItHelps": "Turns a basket muzzle into a positive 'treat cup' for safe outings and vet visits."
+      },
+      {
+        "stage": 3,
+        "name": "Brief Strap & Treat Walk",
+        "rounds": 2,
+        "reps": 6,
+        "passMin": 5,
+        "dropBelow": 4,
+        "advisoryLock": true,
+        "goal": "Wear the clipped basket muzzle for 15\u201330 seconds while eating treats calmly.",
+        "steps": [
+          "Let Wolfie place his nose in, gently clip the strap, and feed treats continuously.",
+          "Take 4 or 5 relaxed steps indoors while rewarding through the basket.",
+          "Unclip calmly before Wolfie starts pawing at his face.",
+          "Build duration slowly over several days, never rushing."
+        ],
+        "stopSigns": "Frantic pawing, rubbing face on floor, or refusing treats through the basket.",
+        "whyItHelps": "Gives everyone extra safety peace of mind around vets or tight spaces."
+      }
+    ]
+  },
+  {
+    "id": "calm-recovery-scatter",
+    "title": "Decompression & Calm Recovery",
+    "category": "Calm & Recovery",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "Find-It Treat Scatter Reset",
+        "rounds": 3,
+        "reps": 6,
+        "passMin": 5,
+        "dropBelow": 4,
+        "advisoryLock": false,
+        "goal": "Drop nose to the ground on 'Find it' to shift from excitement into calm sniffing.",
+        "steps": [
+          "In a quiet spot, say 'Find it!' and toss 3\u20134 small treats into short grass or a rug.",
+          "Let Wolfie sniff out every piece quietly without rushing him.",
+          "Notice his shoulders soften and breathing slow as his nose works.",
+          "Offer a calm praise word when he finishes and looks up."
+        ],
+        "stopSigns": "Too wired to notice treats on the ground\u2014move to a quieter space.",
+        "whyItHelps": "Sniffing lowers heart rate and gives an instant reset after a stressful moment."
+      },
+      {
+        "stage": 2,
+        "name": "Play-to-Calm Off-Switch",
+        "rounds": 2,
+        "reps": 6,
+        "passMin": 5,
+        "dropBelow": 4,
+        "advisoryLock": false,
+        "goal": "Transition smoothly from 10 seconds of upbeat play into a calm sniff reset.",
+        "steps": [
+          "Engage in 10 seconds of mild tug or toy play in the yard.",
+          "Cue 'All done', hide the toy calmly, and immediately toss a 'Find it' treat scatter.",
+          "Reward Wolfie once he settles and checks in with soft eyes.",
+          "Repeat to practice going up in energy and coming right back down."
+        ],
+        "stopSigns": "Jumping for the toy, nonstop barking, or inability to switch to sniffing.",
+        "whyItHelps": "Builds emotional recovery muscles so Wolfie cools down faster after arousal."
+      },
+      {
+        "stage": 3,
+        "name": "Post-Trigger Outdoor Recovery",
+        "rounds": 2,
+        "reps": 6,
+        "passMin": 5,
+        "dropBelow": 4,
+        "advisoryLock": true,
+        "goal": "Use space plus a treat scatter to decompress after noticing a mild outdoor trigger.",
+        "steps": [
+          "After stepping away from a mild walk distraction, pause in a grassy buffer spot.",
+          "Cue 'Find it' and scatter high-value soft treats in the grass.",
+          "Watch for a shake-off, slower breathing, and looser leash before walking on.",
+          "If Wolfie cannot eat, head calmly home and log a rest break."
+        ],
+        "stopSigns": "Refusing treats, scanning back toward the trigger, or trembling.",
+        "whyItHelps": "Prevents trigger stacking across a walk and helps Wolfie finish feeling safe."
+      }
+    ]
+  }
+]
