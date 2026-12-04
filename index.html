@@ -770,6 +770,7 @@
       max-width: 1080px;
       margin: 0 auto;
       display: grid;
+      grid-template-columns: minmax(0, 1fr);
       gap: 8px;
     }
 
@@ -777,6 +778,7 @@
       display: flex;
       align-items: center;
       gap: 10px;
+      min-width: 0;
     }
 
     .dock-bubble-wrap {
@@ -1590,42 +1592,6 @@
         }
         save();
     
-    let deferredInstallPrompt = null;
-    const pwaBanner = document.getElementById('pwaInstallBanner');
-    const pwaInstallBtn = document.getElementById('pwaInstallBtn');
-    const pwaHint = document.getElementById('pwaInstallHint');
-
-    const isSecureForPwa = window.isSecureContext || location.hostname === 'localhost' || location.hostname === '127.0.0.1';
-    if (!isSecureForPwa) {
-      pwaBanner.hidden = false;
-      pwaHint.textContent = 'Note: Android & Desktop PWA install + service worker icons require HTTPS or localhost (currently running under ' + (location.protocol || 'local file') + ').';
-      pwaInstallBtn.disabled = true;
-    }
-
-    window.addEventListener('beforeinstallprompt', (e) => {
-      e.preventDefault();
-      deferredInstallPrompt = e;
-      pwaBanner.hidden = false;
-      pwaInstallBtn.disabled = false;
-      pwaHint.textContent = 'Ready to install Wolfie\'s 2nd Woof onto your device home screen.';
-    });
-
-    pwaInstallBtn.addEventListener('click', async () => {
-      if (!deferredInstallPrompt) {
-        toast('Use Chrome menu (⋮) → "Add to Home screen" or "Install app".');
-        return;
-      }
-      deferredInstallPrompt.prompt();
-      const choice = await deferredInstallPrompt.userChoice.catch(() => ({ outcome: 'dismissed' }));
-      deferredInstallPrompt = null;
-      pwaBanner.hidden = true;
-      if (choice.outcome === 'accepted') toast('Installing Wolfie\'s 2nd Woof! 🐾');
-    });
-
-    document.getElementById('pwaDismissBtn').addEventListener('click', () => {
-      pwaBanner.hidden = true;
-    });
-
     renderAll();
         renderPawgress();
         toast('Backup restored 🐾');
@@ -1805,8 +1771,8 @@
       const dockBtn = document.getElementById('dockWolfieBtn');
       dockBtn.className = `wolfie-stage sm ${wagCls}`;
       const dockImg = document.getElementById('dockWolfieImg');
-      if (dockImg.getAttribute('src') !== src) { dockImg.onerror = () => { dockImg.onerror = null; dockImg.src = MOOD_DATA[wolfieMood] || MOOD_DATA.happy; }; dockImg.src = src; }
-      document.getElementById('dockCosmeticDot').style.background = cos.color;
+      if (dockImg && dockImg.getAttribute('src') !== src) { dockImg.onerror = () => { dockImg.onerror = null; dockImg.src = MOOD_DATA[wolfieMood] || MOOD_DATA.happy; }; dockImg.src = src; }
+      const dockDot = document.getElementById('dockCosmeticDot'); if (dockDot) dockDot.style.background = cos.color;
 
       const pImg = document.getElementById('pawgressWolfieImg');
       const pStage = document.getElementById('pawgressWolfieStage');
@@ -1844,9 +1810,12 @@
 
     function boopWolfie() {
       const img = document.getElementById('dockWolfieImg');
-      img.classList.remove('boop');
-      void img.offsetWidth;
-      img.classList.add('boop');
+      if (img) {
+        img.classList.remove('boop');
+        void img.offsetWidth;
+        img.classList.add('boop');
+      }
+      if (typeof triggerWolfie3DBoop === 'function') triggerWolfie3DBoop();
       beep(760, 0.09, 'sine', 0.08);
       const st = getActiveStage();
       sayWolfie('curious', 'Ears perked! Got a treat or a quick cuddle?', `Step 1: ${st.steps[0]}`);
@@ -1993,42 +1962,6 @@
             selectedSkillId = targetId;
           }
       
-    let deferredInstallPrompt = null;
-    const pwaBanner = document.getElementById('pwaInstallBanner');
-    const pwaInstallBtn = document.getElementById('pwaInstallBtn');
-    const pwaHint = document.getElementById('pwaInstallHint');
-
-    const isSecureForPwa = window.isSecureContext || location.hostname === 'localhost' || location.hostname === '127.0.0.1';
-    if (!isSecureForPwa) {
-      pwaBanner.hidden = false;
-      pwaHint.textContent = 'Note: Android & Desktop PWA install + service worker icons require HTTPS or localhost (currently running under ' + (location.protocol || 'local file') + ').';
-      pwaInstallBtn.disabled = true;
-    }
-
-    window.addEventListener('beforeinstallprompt', (e) => {
-      e.preventDefault();
-      deferredInstallPrompt = e;
-      pwaBanner.hidden = false;
-      pwaInstallBtn.disabled = false;
-      pwaHint.textContent = 'Ready to install Wolfie\'s 2nd Woof onto your device home screen.';
-    });
-
-    pwaInstallBtn.addEventListener('click', async () => {
-      if (!deferredInstallPrompt) {
-        toast('Use Chrome menu (⋮) → "Add to Home screen" or "Install app".');
-        return;
-      }
-      deferredInstallPrompt.prompt();
-      const choice = await deferredInstallPrompt.userChoice.catch(() => ({ outcome: 'dismissed' }));
-      deferredInstallPrompt = null;
-      pwaBanner.hidden = true;
-      if (choice.outcome === 'accepted') toast('Installing Wolfie\'s 2nd Woof! 🐾');
-    });
-
-    document.getElementById('pwaDismissBtn').addEventListener('click', () => {
-      pwaBanner.hidden = true;
-    });
-
     renderAll();
           onSkillOpened(getActiveSkill(), getActiveStage());
         });
@@ -2249,42 +2182,6 @@
             closeRound(true);
             selectedSkillId = skill.id;
         
-    let deferredInstallPrompt = null;
-    const pwaBanner = document.getElementById('pwaInstallBanner');
-    const pwaInstallBtn = document.getElementById('pwaInstallBtn');
-    const pwaHint = document.getElementById('pwaInstallHint');
-
-    const isSecureForPwa = window.isSecureContext || location.hostname === 'localhost' || location.hostname === '127.0.0.1';
-    if (!isSecureForPwa) {
-      pwaBanner.hidden = false;
-      pwaHint.textContent = 'Note: Android & Desktop PWA install + service worker icons require HTTPS or localhost (currently running under ' + (location.protocol || 'local file') + ').';
-      pwaInstallBtn.disabled = true;
-    }
-
-    window.addEventListener('beforeinstallprompt', (e) => {
-      e.preventDefault();
-      deferredInstallPrompt = e;
-      pwaBanner.hidden = false;
-      pwaInstallBtn.disabled = false;
-      pwaHint.textContent = 'Ready to install Wolfie\'s 2nd Woof onto your device home screen.';
-    });
-
-    pwaInstallBtn.addEventListener('click', async () => {
-      if (!deferredInstallPrompt) {
-        toast('Use Chrome menu (⋮) → "Add to Home screen" or "Install app".');
-        return;
-      }
-      deferredInstallPrompt.prompt();
-      const choice = await deferredInstallPrompt.userChoice.catch(() => ({ outcome: 'dismissed' }));
-      deferredInstallPrompt = null;
-      pwaBanner.hidden = true;
-      if (choice.outcome === 'accepted') toast('Installing Wolfie\'s 2nd Woof! 🐾');
-    });
-
-    document.getElementById('pwaDismissBtn').addEventListener('click', () => {
-      pwaBanner.hidden = true;
-    });
-
     renderAll();
             onSkillOpened(getActiveSkill(), getActiveStage());
             beep(580, 0.08);
@@ -2314,42 +2211,6 @@
           db.stageSince[`${db.activeDogId}:${skill.id}`] = Date.now();
           save();
       
-    let deferredInstallPrompt = null;
-    const pwaBanner = document.getElementById('pwaInstallBanner');
-    const pwaInstallBtn = document.getElementById('pwaInstallBtn');
-    const pwaHint = document.getElementById('pwaInstallHint');
-
-    const isSecureForPwa = window.isSecureContext || location.hostname === 'localhost' || location.hostname === '127.0.0.1';
-    if (!isSecureForPwa) {
-      pwaBanner.hidden = false;
-      pwaHint.textContent = 'Note: Android & Desktop PWA install + service worker icons require HTTPS or localhost (currently running under ' + (location.protocol || 'local file') + ').';
-      pwaInstallBtn.disabled = true;
-    }
-
-    window.addEventListener('beforeinstallprompt', (e) => {
-      e.preventDefault();
-      deferredInstallPrompt = e;
-      pwaBanner.hidden = false;
-      pwaInstallBtn.disabled = false;
-      pwaHint.textContent = 'Ready to install Wolfie\'s 2nd Woof onto your device home screen.';
-    });
-
-    pwaInstallBtn.addEventListener('click', async () => {
-      if (!deferredInstallPrompt) {
-        toast('Use Chrome menu (⋮) → "Add to Home screen" or "Install app".');
-        return;
-      }
-      deferredInstallPrompt.prompt();
-      const choice = await deferredInstallPrompt.userChoice.catch(() => ({ outcome: 'dismissed' }));
-      deferredInstallPrompt = null;
-      pwaBanner.hidden = true;
-      if (choice.outcome === 'accepted') toast('Installing Wolfie\'s 2nd Woof! 🐾');
-    });
-
-    document.getElementById('pwaDismissBtn').addEventListener('click', () => {
-      pwaBanner.hidden = true;
-    });
-
     renderAll();
           onSkillOpened(getActiveSkill(), getActiveStage());
           beep(600, 0.08);
@@ -2779,42 +2640,6 @@
       const pick = others[Math.floor(Math.random() * others.length)] || CURRICULUM[0];
       selectedSkillId = pick.id;
   
-    let deferredInstallPrompt = null;
-    const pwaBanner = document.getElementById('pwaInstallBanner');
-    const pwaInstallBtn = document.getElementById('pwaInstallBtn');
-    const pwaHint = document.getElementById('pwaInstallHint');
-
-    const isSecureForPwa = window.isSecureContext || location.hostname === 'localhost' || location.hostname === '127.0.0.1';
-    if (!isSecureForPwa) {
-      pwaBanner.hidden = false;
-      pwaHint.textContent = 'Note: Android & Desktop PWA install + service worker icons require HTTPS or localhost (currently running under ' + (location.protocol || 'local file') + ').';
-      pwaInstallBtn.disabled = true;
-    }
-
-    window.addEventListener('beforeinstallprompt', (e) => {
-      e.preventDefault();
-      deferredInstallPrompt = e;
-      pwaBanner.hidden = false;
-      pwaInstallBtn.disabled = false;
-      pwaHint.textContent = 'Ready to install Wolfie\'s 2nd Woof onto your device home screen.';
-    });
-
-    pwaInstallBtn.addEventListener('click', async () => {
-      if (!deferredInstallPrompt) {
-        toast('Use Chrome menu (⋮) → "Add to Home screen" or "Install app".');
-        return;
-      }
-      deferredInstallPrompt.prompt();
-      const choice = await deferredInstallPrompt.userChoice.catch(() => ({ outcome: 'dismissed' }));
-      deferredInstallPrompt = null;
-      pwaBanner.hidden = true;
-      if (choice.outcome === 'accepted') toast('Installing Wolfie\'s 2nd Woof! 🐾');
-    });
-
-    document.getElementById('pwaDismissBtn').addEventListener('click', () => {
-      pwaBanner.hidden = true;
-    });
-
     renderAll();
       onSkillOpened(getActiveSkill(), getActiveStage());
       beep(700, 0.1);
@@ -2848,42 +2673,6 @@
         db.stageSince[`${db.activeDogId}:${skill.id}`] = Date.now();
         save();
     
-    let deferredInstallPrompt = null;
-    const pwaBanner = document.getElementById('pwaInstallBanner');
-    const pwaInstallBtn = document.getElementById('pwaInstallBtn');
-    const pwaHint = document.getElementById('pwaInstallHint');
-
-    const isSecureForPwa = window.isSecureContext || location.hostname === 'localhost' || location.hostname === '127.0.0.1';
-    if (!isSecureForPwa) {
-      pwaBanner.hidden = false;
-      pwaHint.textContent = 'Note: Android & Desktop PWA install + service worker icons require HTTPS or localhost (currently running under ' + (location.protocol || 'local file') + ').';
-      pwaInstallBtn.disabled = true;
-    }
-
-    window.addEventListener('beforeinstallprompt', (e) => {
-      e.preventDefault();
-      deferredInstallPrompt = e;
-      pwaBanner.hidden = false;
-      pwaInstallBtn.disabled = false;
-      pwaHint.textContent = 'Ready to install Wolfie\'s 2nd Woof onto your device home screen.';
-    });
-
-    pwaInstallBtn.addEventListener('click', async () => {
-      if (!deferredInstallPrompt) {
-        toast('Use Chrome menu (⋮) → "Add to Home screen" or "Install app".');
-        return;
-      }
-      deferredInstallPrompt.prompt();
-      const choice = await deferredInstallPrompt.userChoice.catch(() => ({ outcome: 'dismissed' }));
-      deferredInstallPrompt = null;
-      pwaBanner.hidden = true;
-      if (choice.outcome === 'accepted') toast('Installing Wolfie\'s 2nd Woof! 🐾');
-    });
-
-    document.getElementById('pwaDismissBtn').addEventListener('click', () => {
-      pwaBanner.hidden = true;
-    });
-
     renderAll();
         triggerStageUpModal(`Unlocked Stage ${nextStg} of ${skill.title}!`, nextStg === 3, skill);
       } else if (box.dataset.action === 'back' && cur > 1) {
@@ -2893,42 +2682,6 @@
         db.stageSince[`${db.activeDogId}:${skill.id}`] = Date.now();
         save();
     
-    let deferredInstallPrompt = null;
-    const pwaBanner = document.getElementById('pwaInstallBanner');
-    const pwaInstallBtn = document.getElementById('pwaInstallBtn');
-    const pwaHint = document.getElementById('pwaInstallHint');
-
-    const isSecureForPwa = window.isSecureContext || location.hostname === 'localhost' || location.hostname === '127.0.0.1';
-    if (!isSecureForPwa) {
-      pwaBanner.hidden = false;
-      pwaHint.textContent = 'Note: Android & Desktop PWA install + service worker icons require HTTPS or localhost (currently running under ' + (location.protocol || 'local file') + ').';
-      pwaInstallBtn.disabled = true;
-    }
-
-    window.addEventListener('beforeinstallprompt', (e) => {
-      e.preventDefault();
-      deferredInstallPrompt = e;
-      pwaBanner.hidden = false;
-      pwaInstallBtn.disabled = false;
-      pwaHint.textContent = 'Ready to install Wolfie\'s 2nd Woof onto your device home screen.';
-    });
-
-    pwaInstallBtn.addEventListener('click', async () => {
-      if (!deferredInstallPrompt) {
-        toast('Use Chrome menu (⋮) → "Add to Home screen" or "Install app".');
-        return;
-      }
-      deferredInstallPrompt.prompt();
-      const choice = await deferredInstallPrompt.userChoice.catch(() => ({ outcome: 'dismissed' }));
-      deferredInstallPrompt = null;
-      pwaBanner.hidden = true;
-      if (choice.outcome === 'accepted') toast('Installing Wolfie\'s 2nd Woof! 🐾');
-    });
-
-    document.getElementById('pwaDismissBtn').addEventListener('click', () => {
-      pwaBanner.hidden = true;
-    });
-
     renderAll();
         sayWolfie('gentle', 'Stepping back a stage feels nice and easy.', 'Easier stage loaded—rebuild confidence with smooth reps.');
       }
@@ -3164,42 +2917,6 @@
       save();
       renderPawgress();
   
-    let deferredInstallPrompt = null;
-    const pwaBanner = document.getElementById('pwaInstallBanner');
-    const pwaInstallBtn = document.getElementById('pwaInstallBtn');
-    const pwaHint = document.getElementById('pwaInstallHint');
-
-    const isSecureForPwa = window.isSecureContext || location.hostname === 'localhost' || location.hostname === '127.0.0.1';
-    if (!isSecureForPwa) {
-      pwaBanner.hidden = false;
-      pwaHint.textContent = 'Note: Android & Desktop PWA install + service worker icons require HTTPS or localhost (currently running under ' + (location.protocol || 'local file') + ').';
-      pwaInstallBtn.disabled = true;
-    }
-
-    window.addEventListener('beforeinstallprompt', (e) => {
-      e.preventDefault();
-      deferredInstallPrompt = e;
-      pwaBanner.hidden = false;
-      pwaInstallBtn.disabled = false;
-      pwaHint.textContent = 'Ready to install Wolfie\'s 2nd Woof onto your device home screen.';
-    });
-
-    pwaInstallBtn.addEventListener('click', async () => {
-      if (!deferredInstallPrompt) {
-        toast('Use Chrome menu (⋮) → "Add to Home screen" or "Install app".');
-        return;
-      }
-      deferredInstallPrompt.prompt();
-      const choice = await deferredInstallPrompt.userChoice.catch(() => ({ outcome: 'dismissed' }));
-      deferredInstallPrompt = null;
-      pwaBanner.hidden = true;
-      if (choice.outcome === 'accepted') toast('Installing Wolfie\'s 2nd Woof! 🐾');
-    });
-
-    document.getElementById('pwaDismissBtn').addEventListener('click', () => {
-      pwaBanner.hidden = true;
-    });
-
     renderAll();
     }
 

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wolfies-2nd-woof-v13';
+const CACHE_NAME = 'wolfies-2nd-woof-v14';
 const ASSETS = [
   './',
   './index.html',
@@ -37,6 +37,21 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
+  const isPage = event.request.mode === 'navigate' || event.request.destination === 'document';
+  if (isPage) {
+    // Network-first for the app page so updates pushed to GitHub show up right away;
+    // falls back to the cached copy when offline.
+    event.respondWith(
+      fetch(event.request).then((res) => {
+        if (res && res.status === 200 && res.type === 'basic') {
+          const clone = res.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone)).catch(() => {});
+        }
+        return res;
+      }).catch(() => caches.match(event.request).then((c) => c || caches.match('./index.html')))
+    );
+    return;
+  }
   event.respondWith(
     caches.match(event.request).then((cached) => {
       if (cached) return cached;
@@ -46,7 +61,7 @@ self.addEventListener('fetch', (event) => {
           caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone)).catch(() => {});
         }
         return res;
-      }).catch(() => cached);
+      });
     })
   );
 });
