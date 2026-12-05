@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install check</title>
+<link rel="manifest" href="./manifest.json">
+<style>
+body{font-family:system-ui,sans-serif;background:#14171f;color:#f3e9dc;margin:0;padding:16px;line-height:1.4}
+h1{font-size:1.2rem;margin:0 0 4px} .sub{color:#b9ad9c;font-size:.85rem;margin-bottom:12px}
+.row{padding:7px 10px;margin:4px 0;border-radius:8px;background:#222836;font-size:.85rem;word-break:break-all}
+.ok{border-left:5px solid #4cc97a}.bad{border-left:5px solid #ff5d5d;background:#3a2226}.warn{border-left:5px solid #e8a33d}
+button{font-size:1rem;padding:10px 14px;margin:8px 6px 0 0;border-radius:10px;border:0;background:#e8a33d;color:#14171f;font-weight:700}
+</style></head><body>
+<h1>Wolfie install check</h1>
+<div class="sub">Screenshot this whole page and send it back.</div>
+<div id="out"></div>
+<button id="inst" hidden>Try install now</button>
+<script>
+const out=document.getElementById('out');
+function row(cls,t){const d=document.createElement('div');d.className='row '+cls;d.textContent=t;out.appendChild(d);}
+let promptEvt=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();promptEvt=e;row('ok','Browser says: INSTALLABLE (install prompt fired)');const b=document.getElementById('inst');b.hidden=false;b.onclick=()=>promptEvt.prompt();});
+window.addEventListener('appinstalled',()=>row('ok','App installed'));
+(async()=>{
+  row('', 'Page: '+location.href);
+  row(window.isSecureContext?'ok':'bad','Secure context (https): '+window.isSecureContext);
+  row('', 'Browser: '+navigator.userAgent.slice(0,110));
+  row(matchMedia('(display-mode: standalone)').matches?'warn':'', 'Running as installed app: '+matchMedia('(display-mode: standalone)').matches);
+  let man=null;
+  async function check(url,label){
+    try{const r=await fetch(url,{cache:'no-store'});
+      if(!r.ok){row('bad','MISSING ('+r.status+'): '+label);return null;}
+      row('ok','Found: '+label);return r;
+    }catch(e){row('bad','ERROR fetching '+label+': '+e.message);return null;}
+  }
+  const mr=await check('./manifest.json','manifest.json');
+  if(mr){try{man=await mr.clone().json();row('ok','Manifest reads OK: '+man.name+' / display '+man.display);}catch(e){row('bad','manifest.json is not valid JSON: '+e.message);}}
+  const sw=await check('./sw.js','sw.js');
+  if(man&&man.icons){for(const i of man.icons){await check(i.src,'icon '+i.src+' ('+i.sizes+' '+i.purpose+')');}}
+  for(const f of ['apple-touch-icon.png','curriculum.json','mood-happy.png','mood-perky.png','mood-frisky.png','mood-gentle.png','mood-curious.png','mood-sleepy.png','mood-focused.png','mood-pondering.png','mood-cautious.png','wolfie-assistant.png','index.html']){await check('./'+f,f);}
+  if('serviceWorker' in navigator){
+    try{
+      const reg=await navigator.serviceWorker.register('./sw.js');
+      row('ok','Service worker registered. Scope: '+reg.scope);
+      await navigator.serviceWorker.ready;
+      row('ok','Service worker is ACTIVE');
+    }catch(e){row('bad','Service worker FAILED: '+e.message);}
+  }else row('bad','This browser has no service worker support');
+  setTimeout(()=>{if(!promptEvt)row('warn','No install prompt fired after 8 seconds (reload this page once and wait; the browser needs a second visit after the service worker activates).');},8000);
+})();
+</script></body></html>
